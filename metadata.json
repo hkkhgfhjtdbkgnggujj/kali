@@ -1,0 +1,6 @@
+{
+  "name": "TuxBox",
+  "description": "Run and manage multiple Linux distributions on your Android phone with isolated filesystems, interactive terminal, and package management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
